@@ -1,5 +1,7 @@
 # NT140 · Phân tích lưu lượng HTTPS
 
+**Bản nộp Nhóm 13:** [Báo cáo A4 theo mẫu lớp](Nhom13/NT140_Nhom13_Baocao.pdf) · [Dàn ý trình bày 12 slide](Nhom13/Trinh_bay_Nhom13.md).
+
 Đồ án về dấu vết mạng của HTTPS, đối chứng định kỳ và cách đánh giá tín hiệu đích, chiều truyền.
 
 - Báo cáo PDF 19 trang và kịch bản bảo vệ nằm ở gốc kho.
