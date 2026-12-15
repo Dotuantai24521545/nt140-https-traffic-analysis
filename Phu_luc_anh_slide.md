@@ -11,5 +11,6 @@
 | 23 | H07–H09 | Chỉ 72/72 mẫu khớp hash. Đối chiếu 120/720 và 0/720 phản hồi 503. |
 | 24 | H01 | Chỉ IP phía Windows, adapter Host-only và trạng thái VM trong lúc đọc cấu hình. |
 | 25 | H03–H04 | Phân biệt PCAP phiên close-check với frame 19 trong khối D03B08. |
+| 26 | H14 | Chỉ 188 byte toàn frame, 122 byte tải TCP, sau đó chuyển sang 76 frame của phiên close-check. |
 
-Giữ nhịp trình bày chính theo slide 1–18. Các slide 19–25 là ảnh phụ lục để mở khi đến phần demo hoặc khi giảng viên hỏi. Ảnh H01 và H03–H13 là ảnh giao diện đọc và kiểm chứng nguồn, trừ các ảnh đã ghi rõ là ảnh lịch sử. Danh sách nguồn gốc và SHA-256 nằm trong Minh_chung_goc/manifest.csv.
+Giữ nhịp trình bày chính theo slide 1–18. Các slide 19–26 là ảnh phụ lục để mở khi đến phần demo hoặc khi giảng viên hỏi. Ảnh H01 và H03–H13 là ảnh giao diện đọc và kiểm chứng nguồn, trừ các ảnh đã ghi rõ là ảnh lịch sử. Danh sách nguồn gốc và SHA-256 nằm trong Minh_chung_goc/manifest.csv.

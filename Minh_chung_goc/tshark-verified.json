@@ -1,0 +1,21 @@
+{
+  "version": "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).",
+  "frame_source": "du_lieu/research-main/D03B08-083512/window.pcapng",
+  "frame_sha256": "cd150631ec5affb7ed3adb796a7748c4ec3f245caf5021d579e4440b26555fa4",
+  "frame_filter": "frame.number == 19",
+  "frame": {
+    "frame.number": "19",
+    "ip.src": "192.168.45.10",
+    "tcp.srcport": "47626",
+    "ip.dst": "192.168.45.1",
+    "tcp.dstport": "8443",
+    "frame.len": "188",
+    "tcp.len": "122"
+  },
+  "close_source": "du_lieu/nguon/demo-https-close-check.pcapng",
+  "close_sha256": "42fbdfffaf21a4adb6561013f7ccd5b92a01da801d99799b3d4edc3bad422698",
+  "close_filter": "tcp.port == 8443",
+  "frames": 76,
+  "fin": 2,
+  "rst": 0
+}

@@ -1,0 +1,11 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>NT140 · Đối chiếu bằng TShark</title>
+<style>body{max-width:1050px;margin:28px auto;padding:0 20px;background:#f0f5fa;color:#173450;font:19px/1.45 system-ui}section{background:#fff;padding:15px 24px;margin:16px 0;border-left:5px solid #08766c}h1{margin-bottom:0}h2{margin:0 0 10px}p{margin:8px 0}code{overflow-wrap:anywhere;font-size:15px}td,th{padding:8px 13px;text-align:left;border-bottom:1px solid #bacbd7}table{width:100%;border-collapse:collapse}strong{color:#086b63}</style>
+<h1>Đối chiếu PCAP bằng TShark</h1><p>TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f). · Đọc ngoại tuyến</p>
+<section><h2>D03B08 · frame 19</h2><p><code>du_lieu/research-main/D03B08-083512/window.pcapng</code></p>
+<p>Bộ lọc <code>frame.number == 19</code></p><table><tr><th>Frame</th><th>IP nguồn</th><th>Cổng nguồn</th><th>IP đích</th><th>Cổng đích</th><th>Toàn frame</th><th>Tải TCP</th></tr><tr><td>19</td><td>192.168.45.10</td><td>47626</td><td>192.168.45.1</td><td>8443</td><td>188</td><td>122</td></tr></table>
+<p><strong>188 byte</strong> toàn frame và <strong>122 byte</strong> tải TCP.</p>
+<p>SHA-256 <code>cd150631ec5affb7ed3adb796a7748c4ec3f245caf5021d579e4440b26555fa4</code></p></section>
+<section><h2>Phiên ECHO lịch sử · close-check</h2><p><code>du_lieu/nguon/demo-https-close-check.pcapng</code></p>
+<p>Bộ lọc <code>tcp.port == 8443</code></p>
+<p><strong>76 frame</strong> phù hợp bộ lọc · 2 FIN · 0 RST.</p>
+<p>SHA-256 <code>42fbdfffaf21a4adb6561013f7ccd5b92a01da801d99799b3d4edc3bad422698</code></p></section></html>
