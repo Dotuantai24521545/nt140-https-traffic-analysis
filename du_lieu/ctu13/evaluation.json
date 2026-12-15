@@ -1,0 +1,37 @@
+{
+  "source_sha256": "cee542d4b5efe4fa1cd59b87ece5aaea9a13d8f0abe56cd07cee31590736428c",
+  "scenario": 11,
+  "selected_tcp_rows": 19275,
+  "cutoff": "2011-08-18T15:46:03.583664",
+  "baseline_rows": 9084,
+  "test_unscored": 10037,
+  "rules": {
+    "rare": {
+      "TP": 3,
+      "FP": 33,
+      "FN": 3,
+      "TN": 115,
+      "precision": 0.08333333333333333,
+      "recall": 0.5,
+      "false_positive_rate": 0.22297297297297297
+    },
+    "outbound_share": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 6,
+      "TN": 148,
+      "precision": null,
+      "recall": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "combined": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 6,
+      "TN": 148,
+      "precision": null,
+      "recall": 0.0,
+      "false_positive_rate": 0.0
+    }
+  }
+}

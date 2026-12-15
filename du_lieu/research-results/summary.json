@@ -1,0 +1,125 @@
+{
+  "plan_sha256": "cedd9b5c08e73cf211ff06f28c6dd8ff3c2b41e15a646c83363cd245eec23503",
+  "blocks_expected": 24,
+  "blocks_observed": 24,
+  "days_observed": {
+    "1": [
+      "2026-12-10",
+      "2026-12-14"
+    ],
+    "2": [
+      "2026-12-14"
+    ],
+    "3": [
+      "2026-12-14"
+    ]
+  },
+  "pairs": 24,
+  "primary_median_s": 0.9498955088752155,
+  "bootstrap_95_s": [
+    0.8516107400007513,
+    1.025405201748299
+  ],
+  "holdout": {
+    "A": {
+      "flagged": 12,
+      "eligible": 12,
+      "observed": 12,
+      "wilson_95": [
+        0.7575059933447693,
+        1.0
+      ]
+    },
+    "B": {
+      "flagged": 12,
+      "eligible": 12,
+      "observed": 12,
+      "wilson_95": [
+        0.7575059933447693,
+        1.0
+      ]
+    },
+    "C": {
+      "flagged": 12,
+      "eligible": 12,
+      "observed": 12,
+      "wilson_95": [
+        0.7575059933447693,
+        1.0
+      ]
+    },
+    "D": {
+      "flagged": 0,
+      "eligible": 12,
+      "observed": 12,
+      "wilson_95": [
+        0.0,
+        0.24249400665523077
+      ]
+    },
+    "E": {
+      "flagged": 12,
+      "eligible": 12,
+      "observed": 12,
+      "wilson_95": [
+        0.7575059933447693,
+        1.0
+      ]
+    },
+    "F": {
+      "flagged": 0,
+      "eligible": 12,
+      "observed": 12,
+      "wilson_95": [
+        0.0,
+        0.24249400665523077
+      ]
+    }
+  },
+  "per_day": {
+    "2026-12-10": {
+      "paired_blocks": 5,
+      "median_difference_s": 0.8516107400007513
+    },
+    "2026-12-14": {
+      "paired_blocks": 19,
+      "median_difference_s": 0.9979144535027444
+    }
+  },
+  "transfer": {
+    "10240": {
+      "attempts_in_log": 24,
+      "verified": 24,
+      "verified_with_capture": 24,
+      "median_elapsed_ms": 14.250819001063064,
+      "median_handshake_ms": 22.394446999442152,
+      "median_captured_upstream_tcp_bytes": 10679.0,
+      "median_captured_downstream_tcp_bytes": 2130.0
+    },
+    "102400": {
+      "attempts_in_log": 24,
+      "verified": 24,
+      "verified_with_capture": 24,
+      "median_elapsed_ms": 63.26844799968967,
+      "median_handshake_ms": 21.03027299972382,
+      "median_captured_upstream_tcp_bytes": 102972.0,
+      "median_captured_downstream_tcp_bytes": 2130.0
+    },
+    "1048576": {
+      "attempts_in_log": 24,
+      "verified": 24,
+      "verified_with_capture": 24,
+      "median_elapsed_ms": 556.3532665005368,
+      "median_handshake_ms": 21.922043000813574,
+      "median_captured_upstream_tcp_bytes": 1050403.0,
+      "median_captured_downstream_tcp_bytes": 2130.0
+    }
+  },
+  "availability": {
+    "pairs_observed": 24,
+    "pairs_verified": 24,
+    "control_unavailable": 0,
+    "window_unavailable": 120,
+    "probes_per_mode": 720
+  }
+}

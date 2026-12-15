@@ -1,0 +1,25 @@
+{
+  "verified_blocks": 24,
+  "verified_input_hashes": 144,
+  "ledger": {
+    "started": 26,
+    "collected": 25
+  },
+  "defense": {
+    "E": {
+      "flag": 12
+    },
+    "F": {
+      "no_flag": 12
+    }
+  },
+  "external": {
+    "sha256": "77d06d3f33f1a95fb9f2610f20ead8ce978449077d6ba22d4945b85bd48f75d1",
+    "frames": 14261,
+    "openings": 391,
+    "addresses": 87,
+    "services": 112,
+    "populated_windows": 10,
+    "window_seconds": 30
+  }
+}
